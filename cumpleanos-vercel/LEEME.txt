@@ -1,0 +1,35 @@
+NOCHE DE JOYAS — PUBLICACIÓN EN VERCEL
+
+Este sitio es estático. No necesita instalar dependencias ni ejecutar una
+compilación. La carpeta que se publica debe contener index.html, app.js,
+style.css, vercel.json y la carpeta fotos/.
+
+PUBLICAR DESDE EL PANEL DE VERCEL
+1. Sube a GitHub el contenido de esta carpeta.
+2. En Vercel, importa el repositorio.
+3. Si los archivos están dentro de una subcarpeta, configura Root Directory
+   para que apunte a la carpeta donde está index.html.
+4. Elige Framework Preset: Other.
+5. Deja Build Command vacío y usa . como Output Directory.
+6. Pulsa Deploy.
+
+PUBLICAR DESDE LA TERMINAL
+Abre una terminal en esta carpeta y ejecuta:
+
+  npx vercel --prod
+
+Inicia sesión y confirma esta carpeta como directorio del proyecto.
+
+FOTOS Y DEDICATORIA
+Las tarjetas muestran fotos/1.jpg, fotos/3.jpg y fotos/2.jpg, en ese orden.
+Los nombres deben coincidir exactamente, incluidas mayúsculas y extensión.
+La propiedad phrase al comienzo de app.js contiene la dedicatoria; la lista
+labels contiene los títulos de las tres tarjetas.
+
+MÚSICA Y CONEXIÓN
+El panel Música ofrece un enlace al video de YouTube y una búsqueda alternativa
+por si ese video no está disponible. La página no aloja audio ni lo reproduce
+automáticamente. YouTube y Google Fonts requieren conexión a internet.
+
+Al publicar, las fotos y el resto de la página serán públicos. Esta copia
+no incluye credenciales ni necesita variables de entorno.

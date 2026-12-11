@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041c18"><meta name="description" content="Una noche de joyas, un deseo y una sorpresa de cumpleaños para ti.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Una noche para celebrar · Feliz cumpleaños</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body class="intro-running">
+<section class="jewel-overture" id="overture" aria-label="Intro animada de esmeraldas">
+<div class="overture-aura" aria-hidden="true"></div><div class="overture-orbit orbit-one" aria-hidden="true"></div><div class="overture-orbit orbit-two" aria-hidden="true"></div>
+<div class="overture-message"><p class="eyebrow">ESTA NOCHE ES PARA TI</p><h2>Prepárate para<br><em>algo mágico.</em></h2><p>Toca una joya. Enciende la magia.</p></div>
+<div id="overtureGems" class="overture-gems"></div><div class="overture-flash" aria-hidden="true"></div>
+<button class="overture-skip" id="skipOverture">Saltar intro</button><div class="overture-track" aria-hidden="true"><span></span></div>
+</section>
+<div class="ambient" aria-hidden="true"><div class="halo"></div><div id="stars"></div></div>
+<header><a class="brand" href="./" aria-label="Volver al inicio"><span>◇</span> NOCHE DE JOYAS</a><button class="sound" id="sound" aria-expanded="false" aria-controls="musicPanel">♫ <span>Música</span></button></header>
+<main>
+<section class="scene intro" id="intro">
+<p class="eyebrow">UNA PEQUEÑA SORPRESA, SOLO PARA TI</p>
+<h1>Hay personas que<br>hacen la vida <em>brillar.</em></h1>
+<p class="intro-copy">Hoy celebramos a una de ellas.<br>Esta noche, todas las joyas son para ti.</p>
+<button class="letter-button" id="start" aria-label="Ábreme" aria-expanded="false" aria-controls="memories">
+<span class="envelope" aria-hidden="true"><span class="envelope-back"></span><span class="letter-paper"><span>Para ti</span><span>♡</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="letter-seal">♡</span></span>
+<span class="letter-label">Ábreme</span></button>
+
+<div class="ornament" aria-hidden="true">──── ◇ ────</div><button class="text-button replay-intro" id="replayIntro">Volver a ver la magia</button>
+</section>
+<section class="scene letter-scene" id="letterScene" hidden>
+<div class="memories" id="memories"><p class="eyebrow">LOS TESOROS QUE MÁS IMPORTAN</p><h3>Momentos que <em>brillan.</em></h3><div class="photo-grid" id="photoGrid"></div><blockquote id="dedication">“Mis recuerdos favoritos tienen algo en común: tú. Que este nuevo año de tu vida nos regale muchos más.”</blockquote><p class="signature">Con todo mi cariño ♡</p><button class="text-button" id="replay">Volver a vivir la sorpresa</button></div>
+</section>
+</main>
+<footer><span>HECHO DE RECUERDOS Y UN POCO DE MAGIA</span></footer>
+<aside id="musicPanel" class="music-panel" hidden><div class="panel-heading"><span>LA BANDA SONORA DE ESTA NOCHE</span><button id="closeMusic" aria-label="Cerrar música">×</button></div><p>Dancing on My Own</p><small>Vitamin String Quartet · Bridgerton</small><p class="music-help">Escucha la canción en YouTube. Si el video no está disponible, busca otra versión.</p><p><a href="https://www.youtube.com/watch?v=kjkXxvsxjAs" target="_blank" rel="noopener">Escuchar en YouTube</a></p><p><a href="https://www.youtube.com/results?search_query=Vitamin+String+Quartet+Dancing+on+My+Own" target="_blank" rel="noopener">Buscar otra versión</a></p></aside>
+<dialog id="photoViewer"><button class="close" id="closePhoto" aria-label="Cerrar foto">×</button><img id="largePhoto" alt="Recuerdo ampliado"><p id="largeCaption"></p></dialog>
+</body></html>
